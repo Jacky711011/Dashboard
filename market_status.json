@@ -1,5 +1,5 @@
 {
-    "last_update": "2026-12-09 02:57:55",
+    "last_update": "2026-12-09 03:22:27",
     "market_index": {
         "taiex": {
             "price": 38886.28,
@@ -7,24 +7,24 @@
             "percent": 0.0
         },
         "nasdaq": {
-            "price": 23983.03,
-            "change": 156.99,
-            "percent": 0.66
+            "price": 24035.6,
+            "change": 209.56,
+            "percent": 0.88
         },
         "tsm_adr": {
-            "price": 340.05,
-            "change": -0.75,
-            "percent": -0.22
+            "price": 339.25,
+            "change": -1.55,
+            "percent": -0.45
         },
         "sox": {
-            "price": 8945.29,
-            "change": -46.56,
-            "percent": -0.52
+            "price": 8973.78,
+            "change": -18.07,
+            "percent": -0.2
         },
         "dji": {
-            "price": 50580.8,
-            "change": 160.19,
-            "percent": 0.32
+            "price": 50663.26,
+            "change": 242.65,
+            "percent": 0.48
         },
         "tx": {
             "price": 38886.28,
