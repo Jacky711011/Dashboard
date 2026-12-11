@@ -1,10 +1,10 @@
 {
-    "last_update": "2026-12-11 07:48:35",
+    "last_update": "2026-12-11 15:58:39",
     "market_index": {
         "taiex": {
-            "price": 38633.29,
-            "change": 0.0,
-            "percent": 0.0
+            "price": 36814.39,
+            "change": -2065.73,
+            "percent": -5.31
         },
         "nasdaq": {
             "price": 23334.34,
@@ -13,8 +13,8 @@
         },
         "tsm_adr": {
             "price": 324.26,
-            "change": -17.17,
-            "percent": -5.03
+            "change": -16.11,
+            "percent": -4.73
         },
         "sox": {
             "price": 8794.95,
@@ -27,9 +27,9 @@
             "percent": -3.13
         },
         "tx": {
-            "price": 38633.29,
-            "change": 0.0,
-            "percent": 0.0
+            "price": 36814.39,
+            "change": -2065.73,
+            "percent": -5.31
         }
     },
     "chips": {
