@@ -1,10 +1,10 @@
 {
-    "last_update": "2026-12-15 11:18:12",
+    "last_update": "2026-12-15 20:31:56",
     "market_index": {
         "taiex": {
-            "price": 36254.45,
-            "change": -773.72,
-            "percent": -2.09
+            "price": 36102.06,
+            "change": -926.11,
+            "percent": -2.5
         },
         "nasdaq": {
             "price": 23308.75,
@@ -27,9 +27,9 @@
             "percent": -1.01
         },
         "tx": {
-            "price": 36254.45,
-            "change": -773.72,
-            "percent": -2.09
+            "price": 36102.06,
+            "change": -926.11,
+            "percent": -2.5
         }
     },
     "chips": {
