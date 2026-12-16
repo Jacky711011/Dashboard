@@ -1,8 +1,8 @@
 {
-    "last_update": "2026-12-16 10:34:30",
+    "last_update": "2026-12-16 10:50:40",
     "market_index": {
         "taiex": {
-            "price": 35409.42,
+            "price": 35572.5,
             "change": 0.0,
             "percent": 0.0
         },
@@ -27,7 +27,7 @@
             "percent": -1.62
         },
         "tx": {
-            "price": 35409.42,
+            "price": 35572.5,
             "change": 0.0,
             "percent": 0.0
         }
