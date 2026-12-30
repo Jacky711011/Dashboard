@@ -1,5 +1,5 @@
 {
-    "last_update": "2026-12-31 05:06:09",
+    "last_update": "2026-12-31 05:56:19",
     "market_index": {
         "taiex": {
             "price": 38774.44,
@@ -12,9 +12,9 @@
             "percent": -0.83
         },
         "tsm_adr": {
-            "price": 341.52,
-            "change": -1.07,
-            "percent": -0.31
+            "price": 341.38,
+            "change": -1.21,
+            "percent": -0.35
         },
         "sox": {
             "price": 9491.35,
